@@ -1,0 +1,111 @@
+/* ====== BASE ====== */
+body{
+  background: radial-gradient(1200px circle at 20% 20%, rgba(40, 90, 255, 0.25), transparent 55%),
+              radial-gradient(900px circle at 80% 40%, rgba(180, 60, 255, 0.18), transparent 55%),
+              #0b0f1a;
+  color: white;
+}
+
+.content{
+  margin-top: 30px;
+}
+
+section h2{
+  font-weight: 700;
+}
+
+/* ====== HERO ====== */
+.hero-dark{
+  padding: 120px 0 70px 0;
+  color: #fff;
+  background: radial-gradient(1200px circle at 20% 20%, rgba(40, 90, 255, 0.25), transparent 55%),
+              radial-gradient(900px circle at 80% 40%, rgba(180, 60, 255, 0.18), transparent 55%),
+              #0b0f1a;
+}
+
+.hero-badge{
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.15);
+  font-size: 14px;
+}
+
+.hero-title{
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+  font-size: clamp(38px, 4vw, 60px);
+}
+
+.hero-name{
+  color: #6ea8ff;
+}
+
+.hero-text{
+  opacity: 0.9;
+  max-width: 520px;
+  font-size: 18px;
+}
+
+.hero-photo-wrap{
+  display: inline-block;
+  padding: 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+.hero-photo{
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 999px;
+  display: block;
+}
+
+/* ====== SECTIONS ====== */
+.section-block{
+  padding: 90px 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.section-block .container{
+  width: 100%;
+}
+
+.section-block + .section-block{
+  border-top: 1px solid rgba(255,255,255,0.10);
+}
+
+section{
+  scroll-margin-top: 90px;
+}
+
+/* ====== CARTES ====== */
+.card{
+  background: rgba(17, 24, 39, 0.88);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.20);
+  color: white;
+  backdrop-filter: blur(6px);
+}
+
+.card .text-muted{
+  color: rgba(255,255,255,0.75) !important;
+}
+
+.card p,
+.card li{
+  color: rgba(255,255,255,0.92);
+}
+
+/* ====== BOUTONS ====== */
+.btn-danger{
+  border-radius: 999px;
+  padding: 10px 24px;
+}

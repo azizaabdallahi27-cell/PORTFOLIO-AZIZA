@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - Aziza Benane</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS perso -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- MENU -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Mon Portfolio</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#profil">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiences">Expériences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#competences">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#loisirs">Loisirs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PROFIL -->
+  <header id="top" class="hero hero-dark">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        
+        <div class="col-lg-7">
+          <h2 class="hero-section-title mb-2">Home</h2>
+          <p class="hero-badge mb-3">Étudiante — BUT SCIENCE DES DONNÉES</p>
+  
+          <h1 class="hero-title mb-3">
+            Aziza <span class="hero-name">Benane</span>
+          </h1>
+          
+          <p class="hero-text mb-4">
+            Étudiante en deuxième année de BUT Science des Données à l’IUT Paris Rives de Seine (Université Paris Cité),
+            parcours <strong>Exploration et Modélisation Statistique</strong>, je suis actuellement à la recherche d’une alternance
+            pour ma troisième année à partir de septembre.<br>
+            Je dispose de solides bases en analyse de données, statistiques et data visualisation,
+            notamment avec Excel et Power BI.
+          </p>
+          
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="#contact" class="btn btn-light btn-lg px-4">
+              Recherche d’alternance & Me contacter
+            </a>
+          
+            <a href="cv.pdf" class="btn btn-outline-light btn-lg px-4" target="_blank">
+              Télécharger mon CV
+            </a>
+          </div>
+        </div>
+  
+        <div class="col-lg-5 text-lg-end text-center">
+          <div class="hero-photo-wrap">
+            <img src="images/profil.jpg" class="hero-photo" alt="Photo de profil">
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </header>
+
+  <!-- EXPERIENCES -->
+  <section id="experiences" class="section-block">
+    <div class="container">
+
+      <div class="section-head hero-dark rounded-4 p-4 p-md-5 mb-4">
+        <h2 class="hero-section-title mb-2">Expériences</h2>
+        <p class="hero-badge mb-3">Stages & engagement</p>
+
+        <h3 class="hero-title mb-0" style="font-size: clamp(28px, 3vw, 44px);">
+          Mes expériences <span class="hero-name">professionnelles</span> et associatives
+        </h3>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h3 class="mb-2">Stage d’été — Data Analyst Junior</h3>
+            <p class="text-muted mb-3">Nouakchott (Mauritanie) — 3 mois</p>
+
+            <p class="mb-3">
+              Ministère de la Transformation Numérique et de la Modernisation de l’Administration.
+            </p>
+
+            <ul class="mb-0">
+              <li>Nettoyage et structuration de bases de données</li>
+              <li>Analyse et reporting statistique pour des projets internes</li>
+              <li>Automatisation de tâches avec Python</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h3 class="mb-2">Association — distribution de citernes d’eau</h3>
+            <p class="text-muted mb-3">Nouakchott (Mauritanie)</p>
+
+            <p class="mb-3">
+              Je gère une association qui organise la distribution de citernes d’eau dans les zones
+              où les besoins sont les plus importants.
+            </p>
+
+            <ul class="mb-0">
+              <li>Organisation des distributions et coordination sur le terrain</li>
+              <li>Gestion des priorités selon les besoins des quartiers</li>
+              <li>Travail d’équipe et suivi des actions</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETENCES -->
+  <section id="competences" class="section-block">
+    <div class="container">
+
+      <div class="mb-4">
+        <h2 class="hero-section-title mb-2">Projets</h2>
+        <p class="hero-badge mb-3">Projets académiques & techniques</p>
+
+        <h3 class="hero-title mb-0" style="font-size: clamp(28px, 3vw, 44px);">
+          Projets et <span class="hero-name">compétences techniques</span>
+        </h3>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h4>Automatisation de flux de données (Assurance)</h4>
+            <p class="text-muted">Octobre – Novembre 2025</p>
+
+            <ul>
+              <li>Automatisation de flux de données à partir d’une base d’assurance réelle</li>
+              <li>Développement de variables macro avec <strong>PROC SQL</strong></li>
+              <li>Création et intégration de fichiers de contrôle sous <strong>Excel</strong></li>
+              <li>Génération automatique de programmes <strong>SAS</strong></li>
+              <li>Présentation des résultats au responsable de la recherche statistique</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h4>Analyse de données en épidémiologie clinique</h4>
+            <p class="text-muted">Février – Mars 2025</p>
+
+            <ul>
+              <li>Analyse de données issues d’une étude observationnelle multicentrique</li>
+              <li>Préparation des données : nettoyage, recodage et structuration sous <strong>R</strong></li>
+              <li>Analyses statistiques, suivi des KPI, modélisation et visualisation</li>
+              <li>Rédaction de rapports techniques et présentations orales</li>
+              <li>Gestion du projet à partir d’un cahier des charges et suivi du calendrier</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h4>Concours de data visualisation — INSEE</h4>
+            <p class="text-muted">Mai 2025</p>
+
+            <ul>
+              <li>Participation à un challenge national de data visualisation</li>
+              <li>Analyse de l’accès à l’enseignement supérieur en région parisienne</li>
+              <li>Sélection, nettoyage et traitement des données (Excel, Power BI, Power Query)</li>
+              <li>Conception de supports visuels clairs et percutants</li>
+              <li>Présentation des résultats devant un jury pluridisciplinaire</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h4>Site web portfolio personnel (HTML)</h4>
+            <p class="text-muted">Janvier 2026</p>
+
+            <ul>
+              <li>Conception et développement d’un site web portfolio en <strong>HTML</strong></li>
+              <li>Mise en valeur de projets académiques et d’analyses de données</li>
+              <li>Structuration claire du contenu et des compétences techniques</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5 mb-5">
+        <a href="projets.html" class="btn btn-danger btn-lg">
+          Exemples de projets
+        </a>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- LOISIRS -->
+  <section id="loisirs" class="section-block">
+    <div class="container">
+  
+      <div class="mb-4">
+        <h2 class="hero-section-title mb-2">Loisirs & informations additionnelles</h2>
+        <p class="hero-badge mb-3">Profil personnel</p>
+  
+        <h3 class="hero-title mb-0" style="font-size: clamp(28px, 3vw, 44px);">
+          Centres d’intérêt et <span class="hero-name">compétences transversales</span>
+        </h3>
+      </div>
+  
+      <div class="row g-4">
+  
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h4>Loisirs</h4>
+  
+            <p>
+              Je m’intéresse à des activités qui nourrissent à la fois ma créativité et mon ouverture d’esprit.
+            </p>
+  
+            <p>
+              J’aime <strong>cuisiner</strong>, ce qui développe mon sens de l’organisation et de la précision,
+              <strong>voyager</strong>, afin de découvrir de nouvelles cultures et m’adapter à des environnements variés,
+              et <strong>lire</strong>, notamment des ouvrages liés aux sciences, à l’analyse de données
+              et au développement personnel.
+            </p>
+          </div>
+        </div>
+  
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h4>Informations additionnelles</h4>
+  
+            <p><strong>Compétences techniques</strong></p>
+            <ul>
+              <li>Analyse, traitement et structuration de données</li>
+              <li>Automatisation de processus et workflows de données</li>
+              <li>Reporting et visualisation de données avec Power BI</li>
+              <li>Requêtes, manipulation et gestion de bases de données avec SQL</li>
+              <li>Programmation et analyse de données avec Python et R</li>
+            </ul>
+  
+            <p><strong>Outils</strong></p>
+            <p>
+              Power BI, Excel, SQL, Python, R, SAS, Tableau, HTML, R Shiny
+            </p>
+  
+            <p><strong>Langues</strong></p>
+            <ul>
+              <li>Français</li>
+              <li>Arabe</li>
+              <li>Anglais</li>
+            </ul>
+  
+            <p><strong>Soft skills</strong></p>
+            <ul>
+              <li>Capacité d’adaptation et d’apprentissage rapide</li>
+              <li>Esprit d’équipe</li>
+              <li>Rigueur et organisation</li>
+              <li>Esprit analytique et de synthèse</li>
+            </ul>
+          </div>
+        </div>
+  
+      </div>
+  
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-block">
+    <div class="container">
+
+      <div class="mb-4">
+        <h2 class="hero-section-title mb-2">Contact</h2>
+        <p class="hero-badge mb-0">Me contacter</p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-lg-5">
+          <div class="card p-4 h-100">
+            <h4>Mes coordonnées</h4>
+            <p>
+              Vous pouvez me contacter par e-mail ou par téléphone.
+            </p>
+
+            <p>
+              <strong>Email :</strong><br>
+              <a href="mailto:aziza_bn@icloud.com">aziza_bn@icloud.com</a>
+            </p>
+
+            <p>
+              <strong>Téléphone :</strong><br>
+              <a href="tel:0759307317">07 59 30 73 17</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card p-4 h-100">
+            <h4>Envoyer un message</h4>
+
+            <form id="contactForm">
+              <div class="mb-3">
+                <label for="email" class="form-label">Votre e-mail</label>
+                <input type="email" class="form-control" id="email" placeholder="Votre adresse e-mail" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="message" class="form-label">Votre message</label>
+                <textarea class="form-control" id="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-danger btn-lg">Envoyer</button>
+            </form>
+
+            <p id="confirmationMessage" class="mt-3" style="display: none;">
+              Merci pour votre message, une réponse vous sera accordée le plus tôt possible.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="text-center py-4 text-muted">
+    © 2026 — Portfolio de Aziza Benane
+  </footer>
+
+  <script>
+    const form = document.getElementById("contactForm");
+    const confirmationMessage = document.getElementById("confirmationMessage");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+      confirmationMessage.style.display = "block";
+      form.reset();
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
